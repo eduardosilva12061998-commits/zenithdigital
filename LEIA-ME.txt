@@ -1,0 +1,16 @@
+ZenithDigital - site
+
+Como abrir: de dois cliques em index.html (abre no navegador).
+Para colocar no ar: envie esta pasta inteira (index.html + images) para a hospedagem.
+
+Pastas:
+  index.html            o site completo (uma pagina)
+  images/senhor-estrelas.jpg   foto da ultima secao
+  images/logo/          logo e simbolo em SVG
+
+Antes de publicar, troque no index.html (use Ctrl+F):
+  [PREÇO]                      valor de cada plano (3 vezes)
+  [ITEM DO PLANO]              itens dos planos Decolagem e Orbita
+  (ja preenchido: 5599988233057)
+  [SEU-EMAIL]                  seu e-mail
+  [DEFINA SUA POLÍTICA DE CONTRATO AQUI]   resposta sobre fidelidade
